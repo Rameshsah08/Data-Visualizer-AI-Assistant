@@ -1,0 +1,151 @@
+{
+ "questions": 20,
+ "numbers_correct": 20,
+ "charts_requested": 4,
+ "charts_drawn": 4,
+ "evidence_numbers_verified": "20/20",
+ "median_seconds": 1.1,
+ "max_seconds": 1.35,
+ "detail": [
+  {
+   "question": "What is the total sales?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.03
+  },
+  {
+   "question": "What is the average profit?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.15
+  },
+  {
+   "question": "What is the median quantity per order?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.02
+  },
+  {
+   "question": "How many rows are in the data?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 0.98
+  },
+  {
+   "question": "How many sales values are missing?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 0.96
+  },
+  {
+   "question": "Which region has the highest total sales and what is it?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.03
+  },
+  {
+   "question": "Which region has the lowest total sales and what is it?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 0.99
+  },
+  {
+   "question": "Which category has the lowest total profit and what is it?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.04
+  },
+  {
+   "question": "Which category has the highest average profit and what is it?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.06
+  },
+  {
+   "question": "What is the maximum single sales value?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.07
+  },
+  {
+   "question": "What is the correlation between sales and profit?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.2
+  },
+  {
+   "question": "What share of total sales comes from the biggest region, in percent?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.16
+  },
+  {
+   "question": "Calculate total sales by region and draw a bar chart",
+   "numbers_correct": true,
+   "chart_requested": true,
+   "chart_drawn": true,
+   "seconds": 1.35
+  },
+  {
+   "question": "Show the average profit by category as a bar chart",
+   "numbers_correct": true,
+   "chart_requested": true,
+   "chart_drawn": true,
+   "seconds": 1.33
+  },
+  {
+   "question": "Show total sales by category as a pie chart",
+   "numbers_correct": true,
+   "chart_requested": true,
+   "chart_drawn": true,
+   "seconds": 1.16
+  },
+  {
+   "question": "Draw a line chart of total sales per month and tell me the best month's total",
+   "numbers_correct": true,
+   "chart_requested": true,
+   "chart_drawn": true,
+   "seconds": 1.1
+  },
+  {
+   "question": "What are the top 3 regions by total sales? Give their totals.",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.09
+  },
+  {
+   "question": "What is the average quantity in the East region?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.15
+  },
+  {
+   "question": "What is the total profit in the West region?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.17
+  },
+  {
+   "question": "What is the 90th percentile of sales?",
+   "numbers_correct": true,
+   "chart_requested": false,
+   "chart_drawn": false,
+   "seconds": 1.15
+  }
+ ]
+}

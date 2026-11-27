@@ -1,0 +1,17 @@
+# Local MySQL for development only. Passwords here are throw-away test values.
+# Start:  docker compose up -d        Reset everything:  docker compose down -v && docker compose up -d
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: ai-data-assistant-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: local_root_only_change_me
+      MYSQL_DATABASE: ai_data_assistant
+    ports:
+      - "3006:3306"   # your computer's port 3006 -> MySQL's port 3306 inside the container
+    volumes:
+      - mysql_data:/var/lib/mysql                                          # keeps data between restarts
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql:ro          # creates the two users on first start
+
+volumes:
+  mysql_data:

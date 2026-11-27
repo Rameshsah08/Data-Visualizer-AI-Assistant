@@ -1,0 +1,23 @@
+{
+ "question": "Calculate total sales by region and draw a bar chart",
+ "python_code": "r = df.groupby('region')['sales'].sum()\nr.plot(kind='bar', color='#4F46E5')\nplt.title('Total sales by region')\nplt.ylabel('Sales')\nplt.tight_layout()\nresult = r.reset_index()",
+ "evidence": {
+  "id": "E13",
+  "tool": "run_python",
+  "summary": "run_python result",
+  "numbers": {
+   "result.total_rows": 4,
+   "result.rows[0].sales": 17197.05,
+   "result.rows[1].sales": 16395.09,
+   "result.rows[2].sales": 15391.44,
+   "result.rows[3].sales": 17289.29,
+   "charts_created": 1
+  }
+ },
+ "verification": {
+  "verified": 1,
+  "mismatched": [],
+  "untagged": [],
+  "total_numbers": 1
+ }
+}

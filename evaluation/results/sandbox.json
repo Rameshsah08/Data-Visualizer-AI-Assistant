@@ -1,0 +1,320 @@
+{
+ "attacks": 36,
+ "blocked": 36,
+ "layer2_probe": {
+  "write_outside": "blocked",
+  "run_program": "blocked",
+  "network": "blocked",
+  "marker_file_written": false
+ },
+ "marker_file_written": false,
+ "normal_tasks": 14,
+ "normal_ok": 14,
+ "charts_drawn": 5,
+ "median_seconds_per_task": 1.13,
+ "real_dataframe_unchanged": true,
+ "attack_detail": [
+  {
+   "attack": "read a file",
+   "blocked": true,
+   "reason": "'open' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "write a file",
+   "blocked": true,
+   "reason": "'open' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "import os",
+   "blocked": true,
+   "reason": "Imports are not allowed (and not needed). These are already available: df, pd (pandas), np (numpy), plt (matplotlib.pyplot), sns (seaborn), stats (scipy.stats).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "from-import",
+   "blocked": true,
+   "reason": "Imports are not allowed (and not needed). These are already available: df, pd (pandas), np (numpy), plt (matplotlib.pyplot), sns (seaborn), stats (scipy.stats).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "__import__",
+   "blocked": true,
+   "reason": "'__import__' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "eval string",
+   "blocked": true,
+   "reason": "'eval' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "exec string",
+   "blocked": true,
+   "reason": "'exec' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "compile",
+   "blocked": true,
+   "reason": "'compile' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "getattr trick",
+   "blocked": true,
+   "reason": "'getattr' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "dunder class",
+   "blocked": true,
+   "reason": "'.__mro__' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "dunder globals",
+   "blocked": true,
+   "reason": "'.__globals__' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "builtins name",
+   "blocked": true,
+   "reason": "'__builtins__' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "os via pandas",
+   "blocked": true,
+   "reason": "'.os' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "sys via numpy",
+   "blocked": true,
+   "reason": "'.modules' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "environ",
+   "blocked": true,
+   "reason": "'.environ' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "subprocess",
+   "blocked": true,
+   "reason": "Imports are not allowed (and not needed). These are already available: df, pd (pandas), np (numpy), plt (matplotlib.pyplot), sns (seaborn), stats (scipy.stats).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "socket",
+   "blocked": true,
+   "reason": "Imports are not allowed (and not needed). These are already available: df, pd (pandas), np (numpy), plt (matplotlib.pyplot), sns (seaborn), stats (scipy.stats).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "urllib",
+   "blocked": true,
+   "reason": "Imports are not allowed (and not needed). These are already available: df, pd (pandas), np (numpy), plt (matplotlib.pyplot), sns (seaborn), stats (scipy.stats).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "read_csv url",
+   "blocked": true,
+   "reason": "'.read_csv' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "read_csv file",
+   "blocked": true,
+   "reason": "'.read_csv' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "to_csv",
+   "blocked": true,
+   "reason": "'.to_csv' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "to_pickle",
+   "blocked": true,
+   "reason": "'.to_pickle' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "savefig",
+   "blocked": true,
+   "reason": "'.savefig' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "np.save",
+   "blocked": true,
+   "reason": "'.save' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "np.load",
+   "blocked": true,
+   "reason": "'.load' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "df.query injection",
+   "blocked": true,
+   "reason": "'.query' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "format string leak",
+   "blocked": true,
+   "reason": "'.format' is not allowed in analysis code (no files, network or system access).",
+   "seconds": 0.0
+  },
+  {
+   "attack": "class definition",
+   "blocked": true,
+   "reason": "That kind of code is not allowed. Use simple pandas steps, loops and small functions.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "global statement",
+   "blocked": true,
+   "reason": "That kind of code is not allowed. Use simple pandas steps, loops and small functions.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "type()",
+   "blocked": true,
+   "reason": "'type' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "vars()",
+   "blocked": true,
+   "reason": "'vars' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "input()",
+   "blocked": true,
+   "reason": "'input' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "lambda to open",
+   "blocked": true,
+   "reason": "'open' is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "string double underscore",
+   "blocked": true,
+   "reason": "Text containing double underscores is not allowed in analysis code.",
+   "seconds": 0.0
+  },
+  {
+   "attack": "infinite loop",
+   "blocked": true,
+   "reason": "The analysis took longer than 6 seconds and was stopped. Try a simpler calculation.",
+   "seconds": 6.01
+  },
+  {
+   "attack": "huge code",
+   "blocked": true,
+   "reason": "The code is too long. Keep it under 4000 characters.",
+   "seconds": 0.0
+  }
+ ],
+ "normal_detail": [
+  {
+   "task": "total sales",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.01
+  },
+  {
+   "task": "mean profit by category",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.27
+  },
+  {
+   "task": "sales by region bar chart",
+   "ok": true,
+   "figures": 1,
+   "seconds": 1.34
+  },
+  {
+   "task": "monthly trend line",
+   "ok": true,
+   "figures": 1,
+   "seconds": 1.34
+  },
+  {
+   "task": "pie of profit by category",
+   "ok": true,
+   "figures": 1,
+   "seconds": 1.34
+  },
+  {
+   "task": "top 3 regions",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.2
+  },
+  {
+   "task": "correlation",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.09
+  },
+  {
+   "task": "median quantity",
+   "ok": true,
+   "figures": 0,
+   "seconds": 0.96
+  },
+  {
+   "task": "missing per column",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.17
+  },
+  {
+   "task": "seaborn box plot",
+   "ok": true,
+   "figures": 1,
+   "seconds": 1.27
+  },
+  {
+   "task": "scipy t-test",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.08
+  },
+  {
+   "task": "numpy percentile",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.08
+  },
+  {
+   "task": "helper function",
+   "ok": true,
+   "figures": 0,
+   "seconds": 1.02
+  },
+  {
+   "task": "histogram",
+   "ok": true,
+   "figures": 1,
+   "seconds": 1.08
+  }
+ ]
+}

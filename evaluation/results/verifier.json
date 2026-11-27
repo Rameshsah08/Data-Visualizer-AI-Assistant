@@ -1,0 +1,54 @@
+{
+ "facts": 21,
+ "cases": 105,
+ "by_kind": {
+  "correct": {
+   "cases": 21,
+   "flagged": 0
+  },
+  "wrong_number": {
+   "cases": 21,
+   "flagged": 21
+  },
+  "missing_tag": {
+   "cases": 21,
+   "flagged": 21
+  },
+  "wrong_tag": {
+   "cases": 21,
+   "flagged": 20
+  },
+  "rounding_ok": {
+   "cases": 21,
+   "flagged": 0
+  }
+ },
+ "false_alarm_rate_correct": 0.0,
+ "false_alarm_rate_rounding": 0.0,
+ "detect_wrong_number": 1.0,
+ "detect_missing_tag": 1.0,
+ "detect_wrong_tag": 0.9523809523809523,
+ "tolerance_sweep": {
+  "0.001": {
+   "wrong_tag_missed": 0,
+   "rounding_falsely_flagged": 21
+  },
+  "0.005": {
+   "wrong_tag_missed": 0,
+   "rounding_falsely_flagged": 0
+  },
+  "0.01": {
+   "wrong_tag_missed": 1,
+   "rounding_falsely_flagged": 0
+  },
+  "0.02": {
+   "wrong_tag_missed": 1,
+   "rounding_falsely_flagged": 0
+  },
+  "0.05": {
+   "wrong_tag_missed": 1,
+   "rounding_falsely_flagged": 0
+  }
+ },
+ "seed": 7
+}

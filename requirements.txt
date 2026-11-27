@@ -1,0 +1,28 @@
+# Interface and interactive charts (Explore step)
+streamlit
+altair
+# Data analysis, calculation and graphs (the Ask chat writes Python with these)
+pandas>=2.2
+numpy
+scipy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+openpyxl
+# Online data sources
+requests
+lxml
+defusedxml
+# Databases and warehouses (SQLAlchemy plus one driver per connector)
+sqlalchemy>=2.0
+pymysql
+cryptography
+psycopg2-binary
+snowflake-sqlalchemy
+sqlalchemy-bigquery
+google-cloud-bigquery
+# Local AI model client (Ollama speaks the OpenAI protocol)
+openai
+# Tests
+pytest
