@@ -204,3 +204,15 @@ Results are written to `evaluation/results/`.
 ## Acknowledgements
 
 Thanks to my module lead, Dr Ronald Mo, for the feedback that moved the project from data cleaning to storytelling. Sample data is synthetic. If you use the TMDB API, please follow its terms and credit TMDB as it requires.
+
+# contact me
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rameshsah08)
+[![Linkdln](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rameshk9271746@gmail.com)
+
+
+---
+
+## 🛡️ License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
