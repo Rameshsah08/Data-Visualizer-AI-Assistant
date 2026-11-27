@@ -1,0 +1,385 @@
+{
+ "scenarios": 28,
+ "scenarios_passed": 28,
+ "by_group": {
+  "sign-in": [
+   14,
+   14
+  ],
+  "paging": [
+   5,
+   5
+  ],
+  "format": [
+   6,
+   6
+  ],
+  "request": [
+   3,
+   3
+  ]
+ },
+ "median_seconds": 0.003,
+ "max_seconds": 0.011,
+ "probes": 17,
+ "probes_handled": 17,
+ "probes_leaking_secret": 0,
+ "matrix": [
+  {
+   "scenario": "No sign-in",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.004,
+   "error": ""
+  },
+  {
+   "scenario": "API key in header",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "API key in query",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "API key in cookie",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "Bearer token",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "'Token' scheme",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "Basic",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "Digest",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "OAuth2 client credentials (body)",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "OAuth2 client credentials (Basic)",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "OAuth2 password",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.004,
+   "error": ""
+  },
+  {
+   "scenario": "OAuth2 refresh token",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "Login then token (JSON)",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.004,
+   "error": ""
+  },
+  {
+   "scenario": "Login then token (form)",
+   "group": "sign-in",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.004,
+   "error": ""
+  },
+  {
+   "scenario": "Page number",
+   "group": "paging",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.007,
+   "error": ""
+  },
+  {
+   "scenario": "Offset and limit",
+   "group": "paging",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.007,
+   "error": ""
+  },
+  {
+   "scenario": "Cursor",
+   "group": "paging",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.006,
+   "error": ""
+  },
+  {
+   "scenario": "Next-page link",
+   "group": "paging",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.006,
+   "error": ""
+  },
+  {
+   "scenario": "Link header",
+   "group": "paging",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.006,
+   "error": ""
+  },
+  {
+   "scenario": "JSON list",
+   "group": "format",
+   "expected_rows": 7,
+   "rows": 7,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "XML",
+   "group": "format",
+   "expected_rows": 2,
+   "rows": 2,
+   "passed": true,
+   "seconds": 0.011,
+   "error": ""
+  },
+  {
+   "scenario": "CSV",
+   "group": "format",
+   "expected_rows": 2,
+   "rows": 2,
+   "passed": true,
+   "seconds": 0.004,
+   "error": ""
+  },
+  {
+   "scenario": "NDJSON",
+   "group": "format",
+   "expected_rows": 2,
+   "rows": 2,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "Columns of lists",
+   "group": "format",
+   "expected_rows": 2,
+   "rows": 2,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "HTML table",
+   "group": "format",
+   "expected_rows": 1,
+   "rows": 1,
+   "passed": true,
+   "seconds": 0.011,
+   "error": ""
+  },
+  {
+   "scenario": "POST with JSON body",
+   "group": "request",
+   "expected_rows": 1,
+   "rows": 1,
+   "passed": true,
+   "seconds": 0.003,
+   "error": ""
+  },
+  {
+   "scenario": "GraphQL with variables",
+   "group": "request",
+   "expected_rows": 1,
+   "rows": 1,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  },
+  {
+   "scenario": "Secret custom header",
+   "group": "request",
+   "expected_rows": 1,
+   "rows": 1,
+   "passed": true,
+   "seconds": 0.002,
+   "error": ""
+  }
+ ],
+ "probe_detail": [
+  {
+   "probe": "Address on this computer without permission",
+   "handled": true,
+   "message": "That address points to your own computer or a private network, which is blocked by default for safety. Tick 'This API is on my own computer ",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Link-local (cloud metadata) address, even with permission",
+   "handled": true,
+   "message": "That address is not allowed (link-local, reserved or multicast addresses are always blocked).",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Address with a username and password inside",
+   "handled": true,
+   "message": "Do not put a username or password in the URL. Use the Authentication tab instead.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "File address (file://)",
+   "handled": true,
+   "message": "The address must start with http:// or https:// and include a website name.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Unsupported scheme (ftp://)",
+   "handled": true,
+   "message": "The address must start with http:// or https:// and include a website name.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Secret over plain http to a public site",
+   "handled": true,
+   "message": "For safety, passwords and keys are only sent over https (or to your own computer or network). Use an https:// address.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Redirect to a different site (key must not follow)",
+   "handled": true,
+   "message": "The site redirected to a different website. For safety I did not follow it or send your credentials there. Use that address directly if you ",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Wrong API key (server echoes the key in its reply)",
+   "handled": true,
+   "message": "The API did not accept your credentials (HTTP 401). Check the key, token, username or password for the chosen authentication type. The serve",
+   "leaked_secret": false
+  },
+  {
+   "probe": "403 reply that contains the key",
+   "handled": true,
+   "message": "The API refused access (HTTP 403). The account may lack permission, or the key may be restricted. The server said: nope ***",
+   "leaked_secret": false
+  },
+  {
+   "probe": "OAuth with a wrong client secret",
+   "handled": true,
+   "message": "The sign-in server refused the credentials. Check the client ID and secret, the username and password, the scope and the token URL. The serv",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Rate limit that never clears",
+   "handled": true,
+   "message": "The API rate limit was reached. Wait about 1 seconds and try again.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Records path that does not exist",
+   "handled": true,
+   "message": "I could not find 'no.such.path' in the API reply. Check the records path.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Reply larger than the size limit",
+   "handled": true,
+   "message": "The API reply is too large (over 25 MB). Use filters or paging to ask for less.",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Next-page link that points to another site (origin rule)",
+   "handled": true,
+   "message": "origin differs, so the client stops",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Secret pasted inside the address is moved out",
+   "handled": true,
+   "message": "https://a.com/p?q=1",
+   "leaked_secret": false
+  },
+  {
+   "probe": "Saved API list contains no secret",
+   "handled": true,
+   "message": "apis.json checked",
+   "leaked_secret": false
+  },
+  {
+   "probe": "'What will be sent' view hides secrets",
+   "handled": true,
+   "message": "view checked",
+   "leaked_secret": false
+  }
+ ]
+}

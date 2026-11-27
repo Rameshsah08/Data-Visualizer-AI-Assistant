@@ -521,7 +521,7 @@ class _Client:
             if status == 429 or status >= 500:
                 if status == 429:
                     try:
-                        wait = int(hdrs.get("retry-after", 2 ** attempt))
+                        wait = max(1, int(hdrs.get("retry-after", 2 ** attempt)))
                     except ValueError:
                         wait = 2 ** attempt
                     if attempt == retries:
