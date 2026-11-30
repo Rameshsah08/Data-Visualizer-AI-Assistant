@@ -1,4 +1,4 @@
-# AI_Data_assistant
+# Data-Visualizer-AI-Assistant
 
 A chat-based data analyst that runs on your own computer. You ask a question in plain English. The assistant writes Python, runs it safely on a copy of your data, and answers with a chart and the code behind it. Every number in the answer is checked against evidence that the code produced.
 
