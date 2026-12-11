@@ -1,0 +1,22 @@
+{
+ "first_attempt": {
+  "questions": 20,
+  "used_python": 18,
+  "numbers_correct": 15,
+  "checker_flagged": 16,
+  "wrong_answers": 5,
+  "wrong_and_flagged": 3,
+  "charts_drawn": "3/4",
+  "median_seconds": 3.2
+ },
+ "with_rewrites": {
+  "questions": 20,
+  "used_python": 18,
+  "numbers_correct": 13,
+  "checker_flagged": 14,
+  "wrong_answers": 7,
+  "wrong_and_flagged": 4,
+  "charts_drawn": "3/4",
+  "median_seconds": 5.7
+ }
+}
